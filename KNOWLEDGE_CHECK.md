@@ -14,4 +14,6 @@ Name the Lambda function from your screenshot. Why did Chalice create this funct
 
 **Your answer:**
 
-...
+The screenshot shows that API Gateway sends GET /books/{key} to the Lambda function book-analyzer-dev under the proxy integration heading. Chalice created this new function instead of using my Lab 07
+function, book-analyzer-dev-analyze_new_book because that function starts on S3 uploads and the API is based on HTTP request from API Gateway. Chalice puts all @app.route handlers in this one function and
+picks the right Python script depending on what the request is for.
